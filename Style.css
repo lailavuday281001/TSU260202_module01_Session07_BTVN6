@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+    background: #333;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 50px;
+}
+
+
+.logo {
+    padding-left: 25%;
+}
+.menu a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.container {
+    width: 60%;
+    margin: 20px auto;
+}
+
+.featured, .posts {
+    background: #F4F4F4;
+    padding: 15px;
+    margin-bottom: 1px;
+    border-radius: 5px;
+    line-height: 30px;
+}
+
+.featured a {
+    text-decoration: none;
+    color: #217BFE;
+}
+
+.post {
+    margin-top: 10px;
+}
+
+.footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    height: 40px;
+}
